@@ -98,7 +98,7 @@ jobs:
           count="$(node ./.github/scripts/count-review-comments.mjs)"
           echo "count=${count}" >> "$GITHUB_OUTPUT"
 
-      - uses: anthropics/claude-code-action@8251c103ac8c1d761882c86aba1412c7f583c844 # v1
+      - uses: anthropics/claude-code-action@4411a9e9b0283becf4b924f7bce360fd7756c78c # v1
         with:
           # Subscription token, not an API key: reviews aren't billed
           # separately. Renew it with `claude setup-token`.
